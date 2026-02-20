@@ -1,1 +1,1 @@
-# Proyecto_Integrador_Clinica_Santiago
+estructura inicial del proyecto closes #1
